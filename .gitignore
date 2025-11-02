@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+env/
+.venv
+
+# Python
+__pycache__/
+*.pyc
+*.log
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (optional)
+# *.csv
+# *.xlsx
